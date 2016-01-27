@@ -9,6 +9,3 @@ The solution is divided into projects that reflect the overall architecture of t
 
 When a new Game Project needs to be created, the executable can link against the BombastEngine static library and utilize the full power of Bombast Engine.
 
-***
-
-When a game running on Bombast Engine starts up it:
