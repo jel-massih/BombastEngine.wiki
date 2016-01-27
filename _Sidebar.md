@@ -8,3 +8,4 @@
 * [Solution Overview](https://github.com/jel-massih/BombastEngine/wiki/Solution-Overview)
 * [Creating a New Game](https://github.com/jel-massih/BombastEngine/wiki/Creating-a-New-Game)
 * [How To Build](https://github.com/jel-massih/BombastEngine/wiki/How-To-Build)
+* [Command Line Arguments](https://github.com/jel-massih/BombastEngine/wiki/Command-Line-Arguments)
